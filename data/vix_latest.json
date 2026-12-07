@@ -1,51 +1,10 @@
 {
-  "source": "Yahoo Finance",
+  "source": "CBOE",
   "current": 21.67,
-  "change": null,
-  "change_pct": null,
-  "history": [
-    {
-      "timestamp": "2026-12-04 21:06",
-      "value": 21.82
-    },
-    {
-      "timestamp": "2026-12-04 21:07",
-      "value": 21.84
-    },
-    {
-      "timestamp": "2026-12-04 21:08",
-      "value": 21.85
-    },
-    {
-      "timestamp": "2026-12-04 21:09",
-      "value": 21.83
-    },
-    {
-      "timestamp": "2026-12-04 21:10",
-      "value": 21.84
-    },
-    {
-      "timestamp": "2026-12-04 21:11",
-      "value": 21.81
-    },
-    {
-      "timestamp": "2026-12-04 21:12",
-      "value": 21.81
-    },
-    {
-      "timestamp": "2026-12-04 21:13",
-      "value": 21.75
-    },
-    {
-      "timestamp": "2026-12-04 21:14",
-      "value": 21.65
-    },
-    {
-      "timestamp": "2026-12-04 21:15",
-      "value": 21.67
-    }
-  ],
-  "fetch_time": "2026-12-07 06:16:38",
+  "open": 21.49,
+  "high": 22.42,
+  "low": 18.98,
+  "fetch_time": "2026-12-07 21:24:55",
   "fear_level": "中性",
   "fear_description": "市场情绪平稳",
   "fear_color": "#FFC107"
