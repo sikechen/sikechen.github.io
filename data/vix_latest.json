@@ -5,47 +5,47 @@
   "change_pct": null,
   "history": [
     {
-      "timestamp": "2026-12-18 20:51",
-      "value": 17.52
-    },
-    {
-      "timestamp": "2026-12-18 20:52",
-      "value": 17.52
-    },
-    {
-      "timestamp": "2026-12-18 20:53",
-      "value": 17.5
-    },
-    {
-      "timestamp": "2026-12-18 20:54",
-      "value": 17.48
-    },
-    {
-      "timestamp": "2026-12-18 20:55",
-      "value": 17.42
-    },
-    {
-      "timestamp": "2026-12-18 20:56",
-      "value": 17.4
-    },
-    {
-      "timestamp": "2026-12-18 20:57",
-      "value": 17.37
-    },
-    {
-      "timestamp": "2026-12-18 20:58",
-      "value": 17.3
-    },
-    {
-      "timestamp": "2026-12-18 20:59",
+      "timestamp": "2026-12-18 21:06",
       "value": 17.22
     },
     {
-      "timestamp": "2026-12-18 21:00",
+      "timestamp": "2026-12-18 21:07",
+      "value": 17.23
+    },
+    {
+      "timestamp": "2026-12-18 21:08",
+      "value": 17.22
+    },
+    {
+      "timestamp": "2026-12-18 21:09",
+      "value": 17.24
+    },
+    {
+      "timestamp": "2026-12-18 21:10",
+      "value": 17.28
+    },
+    {
+      "timestamp": "2026-12-18 21:11",
+      "value": 17.31
+    },
+    {
+      "timestamp": "2026-12-18 21:12",
+      "value": 17.33
+    },
+    {
+      "timestamp": "2026-12-18 21:13",
+      "value": 17.34
+    },
+    {
+      "timestamp": "2026-12-18 21:14",
+      "value": 17.39
+    },
+    {
+      "timestamp": "2026-12-18 21:15",
       "value": 17.39
     }
   ],
-  "fetch_time": "2026-12-19 03:54:02",
+  "fetch_time": "2026-12-19 09:52:23",
   "fear_level": "较低",
   "fear_description": "市场情绪较为乐观",
   "fear_color": "#8BC34A"
