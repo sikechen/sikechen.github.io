@@ -46,58 +46,6 @@
         "value": 21.51
       }
     ],
-    "fetch_time": "2026-06-06 06:51:42",
-    "fear_level": "中性",
-    "fear_description": "市场情绪平稳",
-    "fear_color": "#FFC107"
-  },
-  {
-    "source": "Yahoo Finance",
-    "current": 21.51,
-    "change": null,
-    "change_pct": null,
-    "history": [
-      {
-        "timestamp": "2026-06-05 20:06",
-        "value": 21.08
-      },
-      {
-        "timestamp": "2026-06-05 20:07",
-        "value": 21.18
-      },
-      {
-        "timestamp": "2026-06-05 20:08",
-        "value": 21.15
-      },
-      {
-        "timestamp": "2026-06-05 20:09",
-        "value": 21.1
-      },
-      {
-        "timestamp": "2026-06-05 20:10",
-        "value": 21.24
-      },
-      {
-        "timestamp": "2026-06-05 20:11",
-        "value": 21.35
-      },
-      {
-        "timestamp": "2026-06-05 20:12",
-        "value": 21.41
-      },
-      {
-        "timestamp": "2026-06-05 20:13",
-        "value": 21.51
-      },
-      {
-        "timestamp": "2026-06-05 20:14",
-        "value": 21.57
-      },
-      {
-        "timestamp": "2026-06-05 20:15",
-        "value": 21.51
-      }
-    ],
     "fetch_time": "2026-06-06 10:03:05",
     "fear_level": "中性",
     "fear_description": "市场情绪平稳",
@@ -35757,5 +35705,57 @@
     "fear_level": "较低",
     "fear_description": "市场情绪较为乐观",
     "fear_color": "#8BC34A"
+  },
+  {
+    "source": "Yahoo Finance",
+    "current": 14.82,
+    "change": null,
+    "change_pct": null,
+    "history": [
+      {
+        "timestamp": "2026-12-24 18:06",
+        "value": 14.85
+      },
+      {
+        "timestamp": "2026-12-24 18:07",
+        "value": 14.88
+      },
+      {
+        "timestamp": "2026-12-24 18:08",
+        "value": 14.89
+      },
+      {
+        "timestamp": "2026-12-24 18:09",
+        "value": 14.89
+      },
+      {
+        "timestamp": "2026-12-24 18:10",
+        "value": 14.9
+      },
+      {
+        "timestamp": "2026-12-24 18:11",
+        "value": 14.87
+      },
+      {
+        "timestamp": "2026-12-24 18:12",
+        "value": 14.83
+      },
+      {
+        "timestamp": "2026-12-24 18:13",
+        "value": 14.86
+      },
+      {
+        "timestamp": "2026-12-24 18:14",
+        "value": 14.82
+      },
+      {
+        "timestamp": "2026-12-24 18:15",
+        "value": 14.82
+      }
+    ],
+    "fetch_time": "2026-12-24 21:01:26",
+    "fear_level": "极低",
+    "fear_description": "市场情绪极度乐观",
+    "fear_color": "#4CAF50"
   }
 ]
