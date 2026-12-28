@@ -1,11 +1,52 @@
 {
-  "source": "CBOE",
-  "current": 14.82,
-  "open": 15.68,
-  "high": 15.69,
-  "low": 14.69,
-  "fetch_time": "2026-12-28 04:50:28",
-  "fear_level": "极低",
-  "fear_description": "市场情绪极度乐观",
-  "fear_color": "#4CAF50"
+  "source": "Yahoo Finance",
+  "current": 15.82,
+  "change": null,
+  "change_pct": null,
+  "history": [
+    {
+      "timestamp": "2026-12-28 18:10",
+      "value": 15.85
+    },
+    {
+      "timestamp": "2026-12-28 18:11",
+      "value": 15.85
+    },
+    {
+      "timestamp": "2026-12-28 18:12",
+      "value": 15.82
+    },
+    {
+      "timestamp": "2026-12-28 18:13",
+      "value": 15.81
+    },
+    {
+      "timestamp": "2026-12-28 18:14",
+      "value": 15.83
+    },
+    {
+      "timestamp": "2026-12-28 18:15",
+      "value": 15.84
+    },
+    {
+      "timestamp": "2026-12-28 18:16",
+      "value": 15.81
+    },
+    {
+      "timestamp": "2026-12-28 18:17",
+      "value": 15.83
+    },
+    {
+      "timestamp": "2026-12-28 18:18",
+      "value": null
+    },
+    {
+      "timestamp": "2026-12-28 18:18",
+      "value": 15.82
+    }
+  ],
+  "fetch_time": "2026-12-28 18:33:19",
+  "fear_level": "较低",
+  "fear_description": "市场情绪较为乐观",
+  "fear_color": "#8BC34A"
 }
