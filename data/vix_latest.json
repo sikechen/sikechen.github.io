@@ -1,51 +1,51 @@
 {
   "source": "Yahoo Finance",
-  "current": 15.82,
+  "current": 15.43,
   "change": null,
   "change_pct": null,
   "history": [
     {
-      "timestamp": "2026-12-28 18:10",
-      "value": 15.85
+      "timestamp": "2026-12-28 21:06",
+      "value": 15.47
     },
     {
-      "timestamp": "2026-12-28 18:11",
-      "value": 15.85
+      "timestamp": "2026-12-28 21:07",
+      "value": 15.47
     },
     {
-      "timestamp": "2026-12-28 18:12",
-      "value": 15.82
+      "timestamp": "2026-12-28 21:08",
+      "value": 15.48
     },
     {
-      "timestamp": "2026-12-28 18:13",
-      "value": 15.81
+      "timestamp": "2026-12-28 21:09",
+      "value": 15.49
     },
     {
-      "timestamp": "2026-12-28 18:14",
-      "value": 15.83
+      "timestamp": "2026-12-28 21:10",
+      "value": 15.45
     },
     {
-      "timestamp": "2026-12-28 18:15",
-      "value": 15.84
+      "timestamp": "2026-12-28 21:11",
+      "value": 15.43
     },
     {
-      "timestamp": "2026-12-28 18:16",
-      "value": 15.81
+      "timestamp": "2026-12-28 21:12",
+      "value": 15.42
     },
     {
-      "timestamp": "2026-12-28 18:17",
-      "value": 15.83
+      "timestamp": "2026-12-28 21:13",
+      "value": 15.43
     },
     {
-      "timestamp": "2026-12-28 18:18",
-      "value": null
+      "timestamp": "2026-12-28 21:14",
+      "value": 15.43
     },
     {
-      "timestamp": "2026-12-28 18:18",
-      "value": 15.82
+      "timestamp": "2026-12-28 21:15",
+      "value": 15.43
     }
   ],
-  "fetch_time": "2026-12-28 18:33:19",
+  "fetch_time": "2026-12-29 05:57:44",
   "fear_level": "较低",
   "fear_description": "市场情绪较为乐观",
   "fear_color": "#8BC34A"
